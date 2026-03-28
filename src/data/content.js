@@ -283,8 +283,8 @@ export const siteContent = {
   demoFlowNote:
     "After the demo and site assessment, Carbacount creates role-based credentials tailored to each company's operational structure.",
   contact: {
-    email: 'enterprise@carbacount.com',
-    phone: '+1 (800) 241-8820',
-    office: '225 Sustainability Avenue, Austin, TX'
+    email: 'namankumarmahto@proton.me.com',
+    phone: '+91 7480913412',
+    office: 'C. V. Raman Global University Bhubneshwar, Odisha'
   }
 };
